@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rattle &mdash; how deep can you go?</title>
+<meta name="description" content="A daily word game about going down. Seven prompts, twenty-five seconds each, and a long dark shaft under the subway.">
+<meta name="theme-color" content="#0d0b14">
+
+<!-- Share cards. og:url and og:image must be ABSOLUTE, so run
+     `python3 tools/set_og_url.py` once after you push, and it fills these in
+     from your git remote. Until then the image will 404 and the card is plain. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rattle">
+<meta property="og:title" content="Rattle &mdash; how deep can you go?">
+<meta property="og:description" content="Seven prompts. Twenty-five seconds each. Start on the subway platform and keep going down.">
+<meta property="og:url" content="https://YOURNAME.github.io/YOURREPO/">
+<meta property="og:image" content="https://YOURNAME.github.io/YOURREPO/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rattle">
+<meta name="twitter:description" content="Seven prompts. Twenty-five seconds each. How deep can you go?">
+<meta name="twitter:image" content="https://YOURNAME.github.io/YOURREPO/og.png">
+
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='13' font-size='13'>%F0%9F%90%80</text></svg>">
+</head>
+<body>
+<div id="app">
+
+  <!-- ============ TITLE ============ -->
+  <section class="screen" id="scr-title">
+    <canvas id="title-art" width="320" height="180"></canvas>
+    <h1 class="logo">RATTLE</h1>
+    <p class="tag">Seven prompts. Twenty-five seconds each.<br>How far down do you go?</p>
+    <form id="start-form" autocomplete="off" novalidate>
+      <label for="who">Who is going down?</label>
+      <input id="who" name="who" maxlength="18" placeholder="your name" required
+             enterkeyhint="go" spellcheck="false" aria-describedby="who-err">
+      <p class="form-err" id="who-err" role="alert" hidden></p>
+      <button type="submit" class="btn btn-big btn-start" id="btn-start">Scurry into the depths below</button>
+    </form>
+    <p class="fine" id="today-line"></p>
+    <nav class="title-nav">
+      <a href="#hall">Hall of the Rat King</a>
+      <a href="#how">How to play</a>
+    </nav>
+  </section>
+
+  <!-- ============ DIG ============ -->
+  <section class="screen hidden" id="scr-dig">
+    <header class="hud">
+      <div class="hud-depth">
+        <span class="depth-num" id="depth">0</span><span class="depth-unit">m</span>
+        <div class="zone-name" id="zone-name">The Concourse</div>
+      </div>
+      <div class="hud-right">
+        <div class="prompt-count" id="prompt-count">1 / 7</div>
+        <div class="score" id="score">0 pts</div>
+      </div>
+    </header>
+
+    <div class="shaft-wrap">
+      <canvas id="shaft" width="360" height="420"></canvas>
+      <div class="zone-banner" id="zone-banner"></div>
+    </div>
+
+    <!-- Shown instead of the prompt box when a sheet cannot be played: empty,
+         missing, unparseable, or unreachable. Each case says what to do about it. -->
+    <div class="sheet-note hidden" id="sheet-note">
+      <h2 id="sheet-note-title">No sheet for this dig</h2>
+      <p id="sheet-note-body"></p>
+      <button type="button" class="btn btn-ghost" id="sheet-note-retry">Try again</button>
+    </div>
+
+    <div class="prompt-box" id="prompt-box">
+      <div class="timer"><div class="timer-fill" id="timer-fill"></div></div>
+      <h2 class="prompt" id="prompt-text">&nbsp;</h2>
+      <form id="answer-form" autocomplete="off">
+        <!-- autocorrect/autocapitalize are off on purpose: the browser editing
+             the string before js/match.js sees it would defeat the "did you
+             mean" matching, which works on exactly what was typed. -->
+        <input id="answer" maxlength="40" placeholder="type an answer&hellip;" autocomplete="off"
+               autocapitalize="off" autocorrect="off" spellcheck="false"
+               aria-describedby="suggest">
+        <button type="submit" class="btn">Send it down</button>
+      </form>
+      <!-- "did you mean" - hidden until there is a real suggestion. The whole
+           row is a button so it works on a phone without hunting for a target. -->
+      <button type="button" class="suggest" id="suggest" hidden>
+        <span>did you mean</span> <b id="suggest-word"></b><span class="suggest-key">&crarr;</span>
+      </button>
+      <p class="feedback" id="feedback">&nbsp;</p>
+    </div>
+
+    <ul class="answers" id="answer-list"></ul>
+  </section>
+
+  <!-- ============ RESULTS ============ -->
+  <section class="screen hidden" id="scr-results">
+    <h2 class="res-title" id="res-band">Dig complete</h2>
+    <div class="res-depth"><span id="res-depth">0</span> m</div>
+    <p class="res-verdict" id="res-verdict"></p>
+    <canvas id="res-art" width="320" height="120"></canvas>
+    <ul class="answers res-answers" id="res-list"></ul>
+    <div class="res-actions">
+      <button class="btn" id="btn-copy">Copy my dig</button>
+      <a class="btn btn-ghost" href="#hall">See the hall</a>
+      <button class="btn btn-ghost" id="btn-again">Dig again (practice)</button>
+    </div>
+    <p class="fine" id="res-lock"></p>
+    <p class="fine" id="res-shared"></p>
+  </section>
+
+  <!-- ============ HALL ============ -->
+  <section class="screen hidden" id="scr-hall">
+    <h2>Hall of the Rat King</h2>
+    <div id="hall-shared"></div>
+    <div id="hall-shared-today"></div>
+    <div id="hall-shared-days"></div>
+    <p class="fine">Every scored dig on this device, deepest first.</p>
+    <div id="hall-body"></div>
+    <div class="res-actions">
+      <button class="btn btn-ghost" id="btn-back">Back</button>
+      <button class="btn btn-ghost btn-danger" id="btn-wipe">Clear scores</button>
+    </div>
+  </section>
+
+  <!-- ============ HOW TO PLAY ============ -->
+  <section class="screen hidden" id="scr-how">
+    <h2>How to play</h2>
+    <div id="how-body"></div>
+    <div class="res-actions"><button class="btn btn-ghost" id="btn-back2">Back</button></div>
+  </section>
+
+</div>
+<script src="assets/sprites.js"></script>
+<script src="assets/pack.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/render.js"></script>
+<script src="js/match.js"></script>
+<script src="js/sheets.js"></script>
+<script src="config.js"></script>
+<script src="js/net.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>

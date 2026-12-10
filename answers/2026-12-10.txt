@@ -1,0 +1,868 @@
+# ==================================================================
+#  RATTLE - DAILY ANSWER SHEET  2026-12-10
+# ==================================================================
+#
+#  Fill in the blank lines. Everything else is instructions: change
+#  nothing but the blanks, and leave every comment line alone.
+#
+# ------------------------------------------------------------------
+#  THE RULES
+# ------------------------------------------------------------------
+#  1. There are exactly 7 questions. Write one in each Qn| line in
+#     SECTION 1, numbered 1 to 7, in the order players meet them.
+#  2. SECTION 2 holds the answers. Each question gets one block of
+#     six rarity headings, in the order printed.
+#  3. Put each answer on its own line, indented by 4 spaces, directly
+#     under the rarity it belongs to. The indentation is what marks
+#     an answer - an unindented line that is not a rarity is an error.
+#  4. Street Rat through Pizza Rat take as many answers as you like.
+#     Leave a rarity empty if you have nothing for it.
+#  5. The Giant Rat takes EXACTLY ONE answer. That is the only hard
+#     rule in the whole format.
+#  6. Answers must be unique within a question. The same answer under
+#     two rarities is an error, not a bonus.
+#  7. Write each answer the way a correct player would type it. Do
+#     not list alternative spellings: the game matches misspellings
+#     by itself, so "alley way" and "dr mrtns" already find theirs.
+#  8. Do not use "#" at the start of an answer - that makes it a
+#     comment and it vanishes.
+#
+# ------------------------------------------------------------------
+#  THE LADDER  (easiest first)
+# ------------------------------------------------------------------
+#    Street Rat      10   the answer everyone blurts out
+#    House Mouse     15   sounds obscure, is everyone's 2nd thought
+#    Jerry           30   solid, well known
+#    Fat Rat         60   genuinely uncommon
+#    Pizza Rat       85   true obscurity
+#    The Giant Rat  100   EXACTLY ONE - the rarest you can name
+#
+#  Points convert to depth at 10 metres each, so a perfect run of
+#  7 x 100 lands at 7000 m - the very bottom of the shaft.
+#
+# ------------------------------------------------------------------
+#  SECTION 1 - THE SEVEN QUESTIONS
+# ------------------------------------------------------------------
+#  Nothing but the seven questions goes here.
+#
+#  Aim for a spread. Q1 should be guessable by anyone who has been
+#  underground once. Q7 should have one right answer that almost
+#  nobody names - it is worth 100 points and only one player a day
+#  is likely to find it.
+#
+#  The bracketed zone is where each question is played. Use it to
+#  set the difficulty; do not write the zone into the question.
+#
+#    Q1  The Concourse        0 m   the top of the shaft
+#    Q2  The Turnstiles     300 m
+#    Q3  The Third Rail     900 m
+#    Q4  The Storm Drain   2000 m
+#    Q5  The Brick Vault   4000 m
+#    Q6  The Black Water   6000 m
+#    Q7  The Nest          7000 m   the bottom - one true answer
+#
+Q1| Name something you would find at the very bottom of a sewer shaft.
+Q2| Name a sound a rat makes.
+Q3| Name a way a rat gets into a building.
+Q4| Name a disease or illness carried by rats.
+Q5| Name a reason rats are considered clever.
+Q6| Name a famous mouse from film or television.
+Q7| Name a famous rat from film, books or legend.
+
+# ==================================================================
+#  SECTION 2 - THE ANSWERS
+# ==================================================================
+#  One block per question, in the same order as SECTION 1. The
+#  "# --- Qn ---" lines are comments and are ignored; they are here
+#  so you always know which question you are answering.
+#
+#  Type an answer on its own line, indented by 4 spaces, under the
+#  rarity it belongs to. Leave a rarity blank if you have nothing.
+#
+#  Example - one block filled in. Note that House Mouse and Fat Rat
+#  are left empty, which is normal and fine:
+#
+#    Street Rat|
+#        subway
+#        train
+#        platform
+#    House Mouse|
+#    Jerry|
+#        commuter
+#        season ticket holder
+#    Fat Rat|
+#    Pizza Rat|
+#    The Giant Rat|
+#        the thing under the stairs at the end of the platform
+# ==================================================================
+
+# --- Q1 of 7 : The Concourse ---
+Street Rat|
+    rat
+    rats
+    water
+    sewage
+    sludge
+    mud
+    filth
+    rubbish
+    trash
+    garbage
+    debris
+    silt
+    grime
+    dirt
+    scum
+    foam
+    bones
+    rags
+    rubble
+    bricks
+    stones
+    gravel
+    sand
+    clay
+    roots
+    leaves
+    twigs
+    paper
+    plastic
+    bags
+    bottles
+    cans
+    boxes
+    wood
+    wires
+    cables
+    pipes
+    chains
+    ladders
+    steps
+    metal
+    rust
+    darkness
+    silence
+    echo
+    drip
+    puddle
+House Mouse|
+    cockroach
+    cockroaches
+    beetle
+    beetles
+    spider
+    spiders
+    leech
+    leeches
+    worm
+    worms
+    snail
+    snails
+    slime
+    algae
+    moss
+    fungus
+    mould
+    smell
+    stench
+    stink
+    current
+    eddy
+    backwater
+    outfall
+    grate
+    drain
+    culvert
+    tunnel
+    chamber
+    vault
+Jerry|
+    skull
+    jaw
+    skeleton
+    ribcage
+    bone
+    antler
+    shell
+    feather
+    fur
+    rope
+    wire
+    chain
+    padlock
+    key
+    coin
+Fat Rat|
+    bottle
+    jar
+    tin
+    can
+    wrapper
+    toy
+    doll
+    shoe
+Pizza Rat|
+    drowned rat
+    rat skeleton
+    pickled rat
+The Giant Rat|
+    a crown of stolen foil
+
+# --- Q2 of 7 : The Turnstiles ---
+Street Rat|
+    squeak
+    squeaking
+    squeal
+    squealing
+    screech
+    screeching
+    shriek
+    shrieking
+    chitter
+    chittering
+    chatter
+    chattering
+    bark
+    barking
+    hiss
+    hissing
+    growl
+    growling
+    snarl
+    snarling
+    scream
+    screaming
+    gnaw
+    gnawing
+    scrape
+    scraping
+    scratch
+    scratching
+    scuffle
+    scuffling
+    scrabble
+    rustle
+    rustling
+    thump
+    thumping
+    patter
+    tap
+    tapping
+    clattering
+    rattling
+    whine
+    whining
+    mew
+    mewing
+    peep
+    chirp
+House Mouse|
+    purr
+    purring
+    trill
+    twitter
+    twittering
+    cluck
+    cheep
+    chirrup
+    snuffle
+    sniff
+    sniffing
+    rasp
+    croak
+    moan
+    groan
+    whimper
+    whimpering
+    sob
+    cry
+    wail
+    howl
+    yowl
+    bawl
+    shout
+    yell
+    roar
+    bellow
+    clatter
+    clank
+    bang
+    boom
+    crash
+Jerry|
+    teeth chatter
+    jaw clap
+    lip smack
+    ear flutter
+    whisker tremble
+    tail whip
+    tail crack
+    claw tick
+    nail tick
+    paw scrape
+    belly drag
+    foot drum
+    paw drum
+    tail slap
+    wall scratch
+Fat Rat|
+    ultrasonic squeak
+    ultrasonic call
+    infrasonic hum
+    subsonic pulse
+    throat click
+    palate click
+    tongue click
+    chest rumble
+Pizza Rat|
+    silence
+    held breath
+    stillness
+The Giant Rat|
+    the sound of nothing moving
+
+# --- Q3 of 7 : The Third Rail ---
+Street Rat|
+    hole
+    holes
+    gap
+    gaps
+    crack
+    cracks
+    opening
+    open door
+    open window
+    door
+    window
+    vent
+    vent cover
+    grate
+    grating
+    drain
+    drainpipe
+    pipe
+    toilet
+    sewer
+    crawl space
+    sub floor
+    under the floor
+    loft
+    attic
+    roof
+    chimney
+    flue
+    cavity
+    cavity wall
+    gap under door
+    letterbox
+    cat flap
+    pet door
+    broken brick
+    cracked brick
+    crumbling mortar
+    loose tile
+    broken tile
+    hole in the wall
+    broken fence
+    loose board
+    skirting board
+    door frame
+    window frame
+House Mouse|
+    climb
+    climbing
+    scales
+    clamber
+    jump
+    leap
+    bound
+    hop
+    run
+    sprint
+    dash
+    rush
+    bolt
+    dart
+    scamper
+    scuttle
+    scurry
+    skitter
+    creep
+    crawl
+    slither
+    slide
+    slip
+    squeeze
+    wriggle
+    wiggle
+    squirm
+    push
+    shove
+Jerry|
+    chew through
+    gnaw through
+    bite through
+    dig through
+    tunnel under
+    undermine
+    break through
+    force through
+    scratch through
+    scrape through
+    burrow under
+    excavate
+    climb a tree
+    climb a downpipe
+    climb ivy
+Fat Rat|
+    service tunnel
+    utility tunnel
+    cable duct
+    storm drain
+    foul drain
+    downpipe
+    gutter
+    eaves vent
+Pizza Rat|
+    roof edge
+    tile vent
+    weep hole
+The Giant Rat|
+    the door that was already open
+
+# --- Q4 of 7 : The Storm Drain ---
+Street Rat|
+    plague
+    bubonic plague
+    black death
+    leptospirosis
+    Weil's disease
+    hantavirus
+    rat lung fever
+    rat bite fever
+    salmonella
+    salmonellosis
+    typhus
+    murine typhus
+    endemic typhus
+    epidemic typhus
+    toxoplasmosis
+    tularemia
+    rabbit fever
+    rickettsialpox
+    Lyme disease
+    Q fever
+    rabies
+    leishmaniasis
+    Chagas disease
+    sleeping sickness
+    malaria
+    dengue
+    yellow fever
+    Zika
+    west nile virus
+    Japanese encephalitis
+    encephalitis
+    typhoid
+    dysentery
+    cholera
+    giardiasis
+    cryptosporidiosis
+    listeriosis
+    campylobacter
+    E coli infection
+    tapeworm
+    roundworm
+    hookworm
+    ringworm
+    rat lung inflammation
+House Mouse|
+    Leptospira
+    spirochaete
+    rickettsia
+    Bartonella
+    Coxiella
+    Ehrlichia
+    Anaplasma
+    oriental tsutsugamushi
+    scrub typhus
+    Trypanosoma
+    Plasmodium
+    dengue fever
+    Zika virus
+    chikungunya
+    west nile
+    Hendra virus
+    Nipah virus
+    Ebola
+    Marburg virus
+    Lassa fever
+    Machupo
+    Junin
+    murine hepatitis
+    murine norovirus
+    mousepox
+    ectromelia
+    Sendai virus
+    murine parvovirus
+    hantavirus pulmonary syndrome
+Jerry|
+    leptospiral antibodies
+    infected urine
+    rat urine
+    rat droppings
+    contaminated food
+    contaminated water
+    zoonosis
+    zoonotic disease
+    reservoir host
+    vector
+    carrier
+    asymptomatic carrier
+    chronic carrier
+    latent infection
+    persistent infection
+Fat Rat|
+    Weil's syndrome
+    icterohaemorrhagiae
+    septicemia
+    sepsis
+    leptospiral nephritis
+    haemorrhagic fever
+    pulmonary oedema
+    capillary leak
+Pizza Rat|
+    case fatality rate
+    incubation period
+    cytokine storm
+The Giant Rat|
+    a plague with no name
+
+# --- Q5 of 7 : The Brick Vault ---
+Street Rat|
+    clever
+    smart
+    intelligent
+    bright
+    sharp
+    quick
+    quick witted
+    fast learner
+    learns fast
+    adaptable
+    adapts quickly
+    problem solver
+    problem solving
+    resourceful
+    inventive
+    ingenious
+    creative
+    crafty
+    cunning
+    sly
+    wily
+    shrewd
+    astute
+    brainy
+    wise
+    knowing
+    aware
+    alert
+    observant
+    perceptive
+    intuitive
+    thinks ahead
+    plans
+    plots
+    scheming
+    calculating
+    wary
+    cautious
+    careful
+    prudent
+    sensible
+    rational
+    logical
+    good memory
+    great memory
+    learns mazes
+House Mouse|
+    learns tricks
+    opens latches
+    opens doors
+    turns handles
+    presses levers
+    uses tools
+    tool use
+    dexterous
+    agile
+    nimble
+    good balance
+    quick reflexes
+    good reaction time
+    avoids traps
+    learns from traps
+    bait shyness
+    neophobia
+    samples carefully
+    selective eater
+    good judgement
+    makes choices
+    decisive
+    navigates mazes
+    remembers routes
+    good sense of direction
+    cognitive map
+    spatial memory
+    maps territory
+    learns by watching
+    imitates others
+Jerry|
+    insight learning
+    trial and error
+    observational learning
+    social learning
+    latent learning
+    reversal learning
+    learning set
+    cognitive flexibility
+    behavioural flexibility
+    passes the mirror test
+    recognises itself
+    self awareness
+    teaches its young
+    passes knowledge
+    rat culture
+Fat Rat|
+    fine motor skills
+    precise pawing
+    sensitive whiskers
+    vibrissae
+    tactile sensing
+    depth perception
+    body awareness
+    proprioception
+Pizza Rat|
+    cognitive ability
+    intelligence quotient
+    IQ
+The Giant Rat|
+    thinking about whether it is clever
+
+# --- Q6 of 7 : The Black Water ---
+Street Rat|
+    Mickey Mouse
+    Mickey
+    Mortimer Mouse
+    Jerry
+    Jerry the Mouse
+    Tom and Jerry
+    Tom
+    Minnie Mouse
+    Minnie
+    Goofy
+    Pluto
+    Donald Duck
+    Daisy Duck
+    Daisy
+    Stitch
+    Pinky and the Brain
+    the Brain
+    Pinky
+    Rocky and Bullwinkle
+    Bully Maguire
+    The Great Mouse Detective
+    Basil of Baker Street
+    Olivia
+    Speedy Gonzales
+    Stuart Little
+    Stuart
+    Remy
+    Ratatouille
+    The Jetsons
+    Rosie the Jetson
+    Aristocats
+    Aristocat
+    Berlioz
+    Toulouse
+    Marie
+    The Mischiefous Family
+    Mistere Freeman
+    The Mouse Detective
+    Forrest Gump
+    Gump
+    The Mouse That Roared
+    Bugs Bunny
+    Daffy Duck
+    Tweety
+    Sylvester
+    Road Runner
+House Mouse|
+    Mickey Mouse Clubhouse
+    House of Mouse
+    the Mouse Works
+    Mickey Works
+    the Mouse Factory
+    the Disney animators
+    the animation cel
+    the cartoon studio
+    Professor Ratigan
+    Fozzywigg
+    Fozzy Wiggle
+    Sir Hugo
+    Sherlock Holmes
+    Mrs Binks
+    the mice of San Francisco
+    The Mouse on the Golden Pond
+    Forrest Gump mouse
+    the bench
+    the bus stop
+    Jenny
+    Lieutenant Dan
+    the seagull
+    Tom and Jerry kids
+    the Tom and Jerry Show
+    the Tom and Jerry Movie
+    Ratatouille movie
+Jerry|
+    Remy the Chef
+    Linguini
+    Linguine
+    Emile
+    Alfred Lingini
+    Colette Tatouille
+    Gusteau
+    Anton Ego
+    the food critic
+    the taste test
+    the rat who cooks
+    the cooking rat
+    the sous chef
+Fat Rat|
+    the most famous cartoon mouse
+    the world's most famous mouse
+    the greatest mouse
+    Gadget Hackwrench
+    Chip and Dale
+    Chip
+    Dale
+    Monterey Jack
+    An American Tail
+    Fievel
+    Tanya Mousekewitz
+Pizza Rat|
+    the mouse in the Disney logo
+    the cartoon mouse on the clock
+    the mouse from the chocolate bar ad
+    the mouse on the toaster
+    the cartoon mouse on a lunchbox
+The Giant Rat|
+    the mouse nobody remembers naming
+
+# --- Q7 of 7 : The Nest ---
+Street Rat|
+    Ratso
+    the Rat King
+    the Pied Piper
+    the Piper of Hamelin
+    Hamelin
+    the Rats of NIMH
+    NIMH
+    NIMH Ombras
+    the Lord of the Rings
+    the Hobbit
+    the Ring
+    Gollum
+    Smaug
+    the Shire
+    Mordor
+    Rohan
+    Gondor
+    Minas Tirith
+    Isengard
+    Barad dur
+    Mirkwood
+    Lothlorien
+    Rivendell
+    the Ents
+    Treebeard
+    the Balrog
+    the Nazgul
+    Gandalf
+    Frodo
+    Samwise
+    Merry
+    Pippin
+    Aragorn
+    Legolas
+    Gimli
+    Thorin
+    the Company
+    the Fellowship
+    Sauron
+    the Dark Lord
+    the Eye
+    the Eagles
+    the White Tower
+    Saruman
+    the Istari
+    the wizards
+House Mouse|
+    der Rattenkonig
+    the Pied Piper of Hamelin
+    Hamelin Walpurgis
+    the lost children
+    the town of Hamelin
+    the rats led away
+    the rats drowned
+    the river Weser
+    the magic flute
+    the stained glass window
+    the town record
+    the medieval chronicler
+    Albertus Magnus
+    the chronicle
+    1284
+    the plague year
+    old capitan
+    the riverbank
+    the old bridge
+    the legend of Hamelin
+    the Hamelin legend
+    the Hamelin story
+    the Hamelin tale
+    the Hamelin myth
+    the Hamelin fable
+    the painting
+    the rats of the Tower of London
+    the Tower of London rats
+    Ratatoskr
+Jerry|
+    Mickey Mouse
+    Jerry
+    Tom and Jerry
+    Stuart Little
+    Speedy Gonzales
+    Remy
+    Ratatouille
+    Pinky and the Brain
+    The Great Mouse Detective
+    Basil of Baker Street
+    Mistere Freeman
+    The Mischiefous Family
+Fat Rat|
+    the pizza rat
+    the viral pizza rat
+    the rat on the subway
+    the subway rat
+    the train rat
+    the L train rat
+    the New York rat
+    the NYC rat
+Pizza Rat|
+    the deepest rat
+    the bottom rat
+    the last rat named
+    the rat in the Tower of London
+The Giant Rat|
+    the rat that was never named

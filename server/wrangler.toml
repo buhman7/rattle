@@ -1,0 +1,18 @@
+# Rattle shared board - Cloudflare Worker + KV (free tier is plenty).
+#
+# Setup (once):
+#   npm install -g wrangler        # or use npx wrangler ...
+#   wrangler login                 # free Cloudflare account
+#   cd server
+#   wrangler kv namespace create BOARD    # prints an id - paste it below
+#   wrangler deploy                  # prints your https://....workers.dev URL
+#
+# Then paste that URL into config.js at the repo root and commit.
+
+name = "rattle-api"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+
+[[kv_namespaces]]
+binding = "BOARD"
+id = "PASTE_YOUR_KV_NAMESPACE_ID_HERE"

@@ -1,0 +1,879 @@
+# ==================================================================
+#  RATTLE - DAILY ANSWER SHEET  2026-12-11
+# ==================================================================
+#
+#  Fill in the blank lines. Everything else is instructions: change
+#  nothing but the blanks, and leave every comment line alone.
+#
+# ------------------------------------------------------------------
+#  THE RULES
+# ------------------------------------------------------------------
+#  1. There are exactly 7 questions. Write one in each Qn| line in
+#     SECTION 1, numbered 1 to 7, in the order players meet them.
+#  2. SECTION 2 holds the answers. Each question gets one block of
+#     six rarity headings, in the order printed.
+#  3. Put each answer on its own line, indented by 4 spaces, directly
+#     under the rarity it belongs to. The indentation is what marks
+#     an answer - an unindented line that is not a rarity is an error.
+#  4. Street Rat through Pizza Rat take as many answers as you like.
+#     Leave a rarity empty if you have nothing for it.
+#  5. The Giant Rat takes EXACTLY ONE answer. That is the only hard
+#     rule in the whole format.
+#  6. Answers must be unique within a question. The same answer under
+#     two rarities is an error, not a bonus.
+#  7. Write each answer the way a correct player would type it. Do
+#     not list alternative spellings: the game matches misspellings
+#     by itself, so "alley way" and "dr mrtns" already find theirs.
+#  8. Do not use "#" at the start of an answer - that makes it a
+#     comment and it vanishes.
+#
+# ------------------------------------------------------------------
+#  THE LADDER  (easiest first)
+# ------------------------------------------------------------------
+#    Street Rat      10   the answer everyone blurts out
+#    House Mouse     15   sounds obscure, is everyone's 2nd thought
+#    Jerry           30   solid, well known
+#    Fat Rat         60   genuinely uncommon
+#    Pizza Rat       85   true obscurity
+#    The Giant Rat  100   EXACTLY ONE - the rarest you can name
+#
+#  Points convert to depth at 10 metres each, so a perfect run of
+#  7 x 100 lands at 7000 m - the very bottom of the shaft.
+#
+# ------------------------------------------------------------------
+#  SECTION 1 - THE SEVEN QUESTIONS
+# ------------------------------------------------------------------
+#  Nothing but the seven questions goes here.
+#
+#  Aim for a spread. Q1 should be guessable by anyone who has been
+#  underground once. Q7 should have one right answer that almost
+#  nobody names - it is worth 100 points and only one player a day
+#  is likely to find it.
+#
+#  The bracketed zone is where each question is played. Use it to
+#  set the difficulty; do not write the zone into the question.
+#
+#    Q1  The Concourse        0 m   the top of the shaft
+#    Q2  The Turnstiles     300 m
+#    Q3  The Third Rail     900 m
+#    Q4  The Storm Drain   2000 m
+#    Q5  The Brick Vault   4000 m
+#    Q6  The Black Water   6000 m
+#    Q7  The Nest          7000 m   the bottom - one true answer
+#
+Q1| Name something that frightens a rat.
+Q2| Name a word for a baby rat.
+Q3| Name something a rat will eat.
+Q4| Name something a rat can do that a human cannot.
+Q5| Name a reason people keep rats as pets.
+Q6| Name a thing a rat builds.
+Q7| Name a thing you would find at the top of a sewer shaft.
+
+# ==================================================================
+#  SECTION 2 - THE ANSWERS
+# ==================================================================
+#  One block per question, in the same order as SECTION 1. The
+#  "# --- Qn ---" lines are comments and are ignored; they are here
+#  so you always know which question you are answering.
+#
+#  Type an answer on its own line, indented by 4 spaces, under the
+#  rarity it belongs to. Leave a rarity blank if you have nothing.
+#
+#  Example - one block filled in. Note that House Mouse and Fat Rat
+#  are left empty, which is normal and fine:
+#
+#    Street Rat|
+#        subway
+#        train
+#        platform
+#    House Mouse|
+#    Jerry|
+#        commuter
+#        season ticket holder
+#    Fat Rat|
+#    Pizza Rat|
+#    The Giant Rat|
+#        the thing under the stairs at the end of the platform
+# ==================================================================
+
+# --- Q1 of 7 : The Concourse ---
+Street Rat|
+    cat
+    cats
+    dog
+    dogs
+    owl
+    owls
+    hawk
+    hawks
+    eagle
+    eagles
+    snake
+    snakes
+    weasel
+    weasels
+    stoat
+    ferret
+    mink
+    fox
+    raccoon
+    opossum
+    badger
+    human
+    humans
+    person
+    people
+    boot
+    shoe
+    foot
+    stomp
+    loud noise
+    bang
+    thunder
+    lightning
+    fire
+    flame
+    smoke
+    water
+    hose
+    light
+    bright light
+    torch
+    flashlight
+    sudden movement
+    shadow
+    net
+    trap
+    snap trap
+    glue trap
+    cage
+    poison
+    rat poison
+House Mouse|
+    falcon
+    kestrel
+    buzzard
+    harrier
+    osprey
+    goshawk
+    sparrowhawk
+    merlin
+    eagle owl
+    long eared owl
+    tawny owl
+    barn owl
+    great horned owl
+    snowy owl
+    harpy eagle
+    golden eagle
+    bald eagle
+    white tailed eagle
+    the Rat King
+    a dead rat
+    the smell of a dead rat
+    rat droppings
+    the smell of rat droppings
+    other rats
+    the scent of other rats
+    unfamiliar smell
+    chemical smell
+    smoke smell
+    perfume
+    the smell of a cat
+Jerry|
+    dog whistle
+    alarm
+    siren
+    clap
+    shout
+    shouting
+    yell
+    screaming
+    hammer
+    drill
+    power tool
+    vacuum
+    hoover
+    spray bottle
+    bleach
+    ammonia
+    mothballs
+    peppermint
+    cayenne
+Fat Rat|
+    its own shadow
+    a mirror
+    its own reflection
+    the memory of a trap
+    the memory of poison
+    the memory of a cat
+    the memory of a dog
+    the memory of fire
+Pizza Rat|
+    predator urine
+    the smell of a weasel
+    the sound of a hawk
+The Giant Rat|
+    the sound of its own name
+
+# --- Q2 of 7 : The Turnstiles ---
+Street Rat|
+    pup
+    pups
+    puppy
+    puppies
+    baby
+    babies
+    baby rat
+    baby rats
+    young
+    young rat
+    young rats
+    kitten
+    kittens
+    kit
+    kits
+    nestling
+    nestlings
+    child
+    children
+    infant
+    newborn
+    pink pup
+    hairless pup
+    blind pup
+    tiny pup
+    small pup
+    little one
+    baby mouse
+    young mouse
+    juvenile
+    adolescent
+    immature
+    not yet grown
+    part grown
+    half grown
+    growing
+    growing up
+    coming up
+    little rat
+    small rat
+    tiny rat
+    young one
+    young ones
+    newborn pup
+    pinkie
+    tiny one
+    small one
+    young rat pup
+House Mouse|
+    litter
+    litters
+    brood
+    broods
+    clutch
+    clutches
+    offspring
+    progeny
+    issue
+    a litter of pups
+    a brood of pups
+    pup rat
+    young pup
+    young pups
+    small pups
+    little pups
+    tiny pups
+    pink pups
+    hairless pups
+    blind pups
+    naked pups
+    stillborn
+    runts
+    the runt
+Jerry|
+    weaned
+    weanling
+    weanlings
+    suckling
+    suckling pup
+    nursing
+    nursing young
+    milk fed
+    hand reared
+    hand raised
+    bottle reared
+    fostered
+    foster pup
+    foster mother
+    wet nurse
+Fat Rat|
+    neoteny
+    altricial
+    precocial
+    nidicolous
+    nidifugous
+    hatchling
+    egg tooth
+    neotenous
+Pizza Rat|
+    the litter runt
+    the smallest pup
+    the last pup
+    the runt that survived
+The Giant Rat|
+    the last pup of a dead colony
+
+# --- Q3 of 7 : The Third Rail ---
+Street Rat|
+    cheese
+    pizza
+    bread
+    crumbs
+    scraps
+    leftovers
+    food
+    grain
+    wheat
+    oats
+    barley
+    rice
+    corn
+    maize
+    seed
+    seeds
+    nuts
+    acorns
+    berries
+    fruit
+    apple
+    banana
+    orange
+    melon
+    grapes
+    raisins
+    meat
+    bacon
+    ham
+    sausage
+    chicken
+    beef
+    pork
+    lamb
+    fish
+    salmon
+    egg
+    eggs
+    insects
+    worms
+    grubs
+    carrion
+    bones
+    fat
+    grease
+    chocolate
+    peanut butter
+House Mouse|
+    dog food
+    cat food
+    bird seed
+    suet
+    lard
+    tallow
+    dripping
+    bone marrow
+    gristle
+    snouts
+    ears
+    tails
+    feet
+    feathers
+    shells
+    sunflower seeds
+    walnuts
+    hazelnuts
+    almonds
+    cashews
+    pistachios
+    pecans
+    peanuts
+    beans
+    peas
+    lentils
+    chickpeas
+    pasta
+    noodles
+    cereal
+    porridge
+Jerry|
+    cardboard
+    paper
+    books
+    glue
+    wallpaper paste
+    starch
+    flour
+    soap
+    candle
+    wax
+    wool
+    cloth
+    cotton
+    hair
+Fat Rat|
+    plastic
+    foam
+    insulation
+    wiring
+    cable sheathing
+    lead piping
+    drywall
+    plaster
+Pizza Rat|
+    each other
+    a dead rat
+    its own young
+The Giant Rat|
+    the thing it was named for
+
+# --- Q4 of 7 : The Storm Drain ---
+Street Rat|
+    swim
+    tread water
+    dive
+    hold its breath
+    survive a fall
+    fall from any height
+    survive any fall
+    land on its feet
+    fit through a gap
+    squeeze through a hole
+    chew through lead
+    chew through concrete
+    chew through wood
+    climb a pipe
+    climb a wall
+    climb a drainpipe
+    run backwards
+    taste with its whiskers
+    hear ultrasound
+    smell better than you
+    see in the dark
+    live in the dark
+    gnaw continuously
+    teeth never stop growing
+    teeth grow forever
+    breed fast
+    multiply quickly
+    have many babies
+    live in a colony
+    live in a burrow
+    tunnel through soil
+    dig tunnels
+    go down a drain
+    walk along a wire
+    balance on a wire
+    right itself
+    recover quickly
+    heal fast
+    resist disease
+    tolerate cold
+    survive winter
+    live underground
+    live below the city
+    be small
+    be flexible
+House Mouse|
+    swim treading water while carrying food
+    swim across a river
+    swim across a harbour
+    swim a mile
+    swim through a sewer
+    swim upstream
+    dive and stay down
+    hold its breath for three minutes
+    come up breathing
+    close its ears
+    close its nose
+    plug its ears
+    whistle ultrasonically
+    chirp
+    purr
+    grind its teeth
+    brux
+    chatter its teeth
+    bare its teeth
+    arch its back
+    hiss at a dog
+    stand on hind legs
+    box with a rival
+    wrestle
+    fight
+    wrestle a cat
+    fit through a quarter inch gap
+    fit through a hole the size of its head
+    get through a gap the size of a coin
+    chew through cinder block
+Jerry|
+    chew through aluminium
+    chew through plastic
+    chew through wiring
+    chew through pipes
+    chew through books
+    chew through leather
+    chew through soap
+    chew through bone
+    swim against a current
+    swim in the dark
+    navigate by whiskers
+    navigate by touch
+    feel the draft
+    feel the vibration
+    sense the vibration
+    hear a heartbeat
+Fat Rat|
+    collapse its ribs
+    compress its skeleton
+    squeeze through a coin slot
+    get under a door
+    pass through a grate
+Pizza Rat|
+    hold its breath for five minutes
+    survive a fall into the shaft
+    come back up the toilet
+The Giant Rat|
+    fit through the gap its own tail made
+
+# --- Q5 of 7 : The Brick Vault ---
+Street Rat|
+    pet
+    pets
+    companion
+    company
+    friendly
+    nice
+    sweet
+    lovely
+    cute
+    adorable
+    lovable
+    charming
+    endearing
+    appealing
+    attractive
+    pretty
+    beautiful
+    good looking
+    handsome
+    loving
+    affectionate
+    cuddly
+    huggable
+    snuggly
+    snuggling
+    cuddling
+    nuzzle
+    purr
+    purring
+    clean
+    tidy
+    neat
+    well kept
+    groomed
+    bathed
+    washed
+    fresh
+    no smell
+    smells nice
+    not smelly
+    odourless
+    mild smell
+    soft
+    soft fur
+    silky
+    fluffy
+    plush
+House Mouse|
+    cheap
+    inexpensive
+    low cost
+    affordable
+    small
+    small pet
+    easy
+    easy to keep
+    easy care
+    low maintenance
+    quiet
+    makes no noise
+    not noisy
+    clean cage
+    easy to clean
+    small cage
+    indoor pet
+    apartment pet
+    flat pet
+    city pet
+    good for children
+    good with children
+    child friendly
+    family pet
+    good first pet
+    first pet
+    starter pet
+    beginner pet
+    no experience needed
+    not fussy
+    eats anything
+Jerry|
+    intelligent
+    smart
+    clever
+    trainable
+    learns tricks
+    trick trained
+    responsive
+    litter trained
+    house trained
+    toilet trained
+    handles well
+    easy to handle
+    good to handle
+    not aggressive
+    not nippy
+Fat Rat|
+    social
+    social animal
+    lives in groups
+    needs a friend
+    needs company
+    better in pairs
+    must not be alone
+    enjoys other rats
+Pizza Rat|
+    costs little
+    needs little space
+    makes no mess
+The Giant Rat|
+    because it was the only one left
+
+# --- Q6 of 7 : The Black Water ---
+Street Rat|
+    nest
+    nests
+    burrow
+    burrows
+    tunnel
+    tunnels
+    run
+    runs
+    runway
+    runways
+    gallery
+    galleries
+    chamber
+    chambers
+    den
+    dens
+    lair
+    lairs
+    hole
+    holes
+    tunnel system
+    tunnel network
+    warren
+    warrens
+    colony
+    settlement
+    village
+    town
+    city
+    suburb
+    neighbourhood
+    district
+    quarter
+    borough
+    territory
+    domain
+    kingdom
+    empire
+    house
+    family
+    clan
+    tribe
+    burrow system
+    nest mound
+    mound
+    dome
+    dome nest
+    roof
+    ceiling
+House Mouse|
+    middens
+    lodgen
+    lodging
+    dwelling
+    abode
+    habitation
+    habitat
+    shelter
+    refuge
+    sanctuary
+    cover
+    protection
+    hide
+    hiding place
+    hideout
+    snug
+    corner
+    nook
+    cranny
+    crevice
+    passage
+    corridor
+    hallway
+    passageway
+    route
+    path
+    track
+    trail
+Jerry|
+    nest of straw
+    nest of hay
+    nest of grass
+    nest of leaves
+    nest of moss
+    nest of hair
+    nest of fur
+    nest of wool
+    nest of cotton
+    nest of cloth
+    nest of paper
+    nest of cardboard
+    nest of string
+    nest of yarn
+    nest of feathers
+Fat Rat|
+    nest of down
+    nest of thistle down
+    nest of silk
+    nest of cobweb
+    nest of spider silk
+    nest of plastic
+    nest of foil
+    nest of insulation
+Pizza Rat|
+    a nest of the city
+    a city under the city
+    a nest of stolen things
+The Giant Rat|
+    a nest made of the city
+
+# --- Q7 of 7 : The Nest ---
+Street Rat|
+    street
+    road
+    pavement
+    sidewalk
+    kerb
+    curb
+    gutter
+    gully
+    grate
+    grating
+    manhole
+    manhole cover
+    cover
+    lid
+    hatch
+    trapdoor
+    access cover
+    iron cover
+    iron lid
+    steel cover
+    metal plate
+    heavy lid
+    bolted lid
+    locked lid
+    padlock
+    chain
+    handle
+    hook
+    pry bar
+    crowbar
+    lever
+    bolt
+    screw
+    nail
+    rivet
+    key
+    keyhole
+    lamp post
+    street light
+    bollard
+    rail
+    railing
+    fence
+    gate
+House Mouse|
+    light pole
+    light standard
+    post
+    pole
+    column
+    pillar
+    stanchion
+    barrier
+    handrail
+    banister
+    balustrade
+    baluster
+    newel post
+    capstone
+    coping
+    edging
+    border
+    rim
+    lip
+    flange
+    collar
+    ring
+    hoop
+    band
+    strap
+    belt
+    tie rod
+    stay
+    brace
+    buttress
+Jerry|
+    pavement slab
+    concrete slab
+    stone slab
+    flagstone
+    paving stone
+    setts
+    cobble
+    cobblestone
+    blue plaques
+    granite kerb
+    granite edging
+    manhole ring
+    manhole frame
+    cast iron frame
+    cast iron ring
+Fat Rat|
+    the street above
+    the road above
+    the city above
+    the world above
+    the surface
+    the surface above
+    the very top
+    the summit
+Pizza Rat|
+    the sky above
+    the open sky
+    daylight
+The Giant Rat|
+    a second shaft going down

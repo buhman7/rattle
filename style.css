@@ -1,0 +1,195 @@
+/* Rattle - a pixel word game about going down. */
+:root{
+  --ink:#12101a; --ink2:#1b1826; --panel:#221e30; --panel2:#2b2639;
+  --fur:#7c7589; --fur-lt:#b0a9bc; --pink:#e99eb0; --pink-dk:#c67485;
+  --cheese:#f7cd5c; --cheese-dk:#d6a034; --water:#78d6ec; --water-dk:#3a96be;
+  --bone:#e8e8f0; --danger:#e2604f; --good:#7de0a0;
+  --line:#3a3450; --txt:#e9e6f2; --txt-dim:#9a94ad;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--ink); color:var(--txt);
+  font-family:var(--mono); font-size:15px; line-height:1.5;
+  -webkit-font-smoothing:none; image-rendering:pixelated;
+  min-height:100dvh;
+}
+#app{max-width:520px;margin:0 auto;padding:14px 14px 40px}
+.hidden{display:none !important}
+canvas{image-rendering:pixelated;display:block}
+h1,h2{margin:0 0 8px;letter-spacing:.06em}
+a{color:var(--water)}
+.fine{color:var(--txt-dim);font-size:12px}
+
+/* ---------- title ---------- */
+.logo{
+  font-size:38px;text-align:center;margin:6px 0 2px;color:var(--cheese);
+  text-shadow:3px 3px 0 #6b4a12, 6px 6px 0 #000;
+}
+.tag{text-align:center;color:var(--txt-dim);margin:0 0 18px}
+#title-art,#res-art{
+  width:100%;height:auto;background:#0d0b14;
+  border:2px solid var(--line);border-radius:2px;margin-bottom:10px;
+}
+form#start-form{display:flex;flex-direction:column;gap:8px;margin-bottom:14px}
+label{font-size:12px;color:var(--txt-dim);text-transform:uppercase;letter-spacing:.1em}
+input{
+  font-family:var(--mono);font-size:16px;padding:11px 12px;
+  background:var(--panel);color:var(--txt);
+  border:2px solid var(--line);border-radius:2px;outline:none;width:100%;
+}
+input:focus{border-color:var(--cheese)}
+.btn{
+  font-family:var(--mono);font-size:15px;font-weight:700;letter-spacing:.04em;
+  padding:11px 14px;border:2px solid #000;border-radius:2px;cursor:pointer;
+  background:var(--cheese);color:#2a1e05;
+  box-shadow:3px 3px 0 #000; text-decoration:none; display:inline-block; text-align:center;
+}
+.btn:hover{background:#ffdd7a}
+.btn:active{transform:translate(3px,3px);box-shadow:0 0 0 #000}
+.btn-big{font-size:17px;padding:14px}
+/* the start label is long ("Scurry into the depths below"): full-width and
+   wrappable, so it can never push a narrow phone into horizontal scroll */
+#start-form .btn-start{display:block;width:100%;white-space:normal;
+  line-height:1.3;font-size:16px;padding:13px 10px}
+.btn-ghost{background:var(--panel);color:var(--txt);border-color:var(--line)}
+.btn-ghost:hover{background:var(--panel2)}
+.btn-danger{background:var(--danger);color:#fff}
+.title-nav{display:flex;gap:16px;justify-content:center;font-size:13px;margin-top:6px}
+
+/* ---------- dig ---------- */
+.hud{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:8px}
+.hud-depth{display:flex;align-items:baseline;gap:4px;flex-wrap:wrap}
+.depth-num{font-size:34px;font-weight:700;color:var(--water);text-shadow:2px 2px 0 #000}
+.depth-unit{font-size:16px;color:var(--water-dk)}
+.zone-name{width:100%;font-size:12px;color:var(--txt-dim);letter-spacing:.12em;text-transform:uppercase}
+.hud-right{text-align:right}
+.prompt-count{font-size:12px;color:var(--txt-dim)}
+.score{font-size:18px;color:var(--cheese);font-weight:700}
+
+.shaft-wrap{position:relative;border:2px solid var(--line);background:#0d0b14;overflow:hidden}
+#shaft{width:100%;height:auto}
+.zone-banner{
+  position:absolute;left:0;right:0;top:38%;text-align:center;
+  font-size:20px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--cheese);text-shadow:2px 2px 0 #000;opacity:0;pointer-events:none;
+  transition:opacity .4s;
+}
+.zone-banner.show{opacity:1}
+
+.prompt-box{margin-top:10px}
+.timer{height:8px;background:var(--panel);border:2px solid var(--line);margin-bottom:8px}
+.timer-fill{height:100%;width:100%;background:var(--good);transition:width .25s linear}
+.timer-fill.warn{background:var(--cheese)}
+.timer-fill.crit{background:var(--danger)}
+.prompt{font-size:19px;color:var(--txt);min-height:1.4em}
+.form-err{font-size:12px;color:var(--danger);margin:0;min-height:1em}
+input[aria-invalid="true"]{border-color:var(--danger)}
+#answer-form{display:flex;gap:8px}
+.feedback{min-height:1.4em;font-size:13px;margin:8px 0 0}
+.feedback.hit{color:var(--good)}
+.feedback.king{color:var(--cheese);font-weight:700}
+.feedback.miss{color:var(--danger)}
+
+/* "did you mean" pill. Sits under the answer field and only exists while
+   there is a real near-miss to offer, so it never competes with the prompt. */
+.suggest{
+  display:flex;align-items:center;gap:6px;margin-top:8px;width:100%;
+  padding:7px 10px;font:inherit;font-size:13px;text-align:left;cursor:pointer;
+  background:var(--panel);color:var(--txt-dim);
+  border:2px dashed var(--line);
+}
+.suggest:hover,.suggest:focus-visible{background:var(--panel2);color:var(--txt);border-color:var(--fur)}
+.suggest b{color:var(--cheese);font-weight:700}
+/* The return glyph is the only affordance that says "Enter takes this". */
+.suggest-key{margin-left:auto;color:var(--fur);font-size:15px;line-height:1}
+
+/* Replaces .prompt-box when a sheet cannot be played. Deliberately quieter
+   than an error dialog: a missing day is a normal state, not a crash. */
+.sheet-note{
+  margin-top:10px;padding:14px;background:var(--panel);
+  border:2px solid var(--line);border-left:3px solid var(--cheese);
+}
+.sheet-note h2{margin:0 0 6px;font-size:16px;color:var(--cheese)}
+.sheet-note p{margin:0 0 12px;font-size:13px;color:var(--txt-dim);white-space:pre-wrap}
+.sheet-note .btn{font-size:12px}
+
+.answers{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-direction:column;gap:4px}
+.answers li{
+  display:flex;justify-content:space-between;gap:8px;align-items:baseline;
+  padding:6px 8px;background:var(--panel);border-left:3px solid var(--line);font-size:13px;
+}
+.answers li .q{color:var(--txt-dim);flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.answers li .tier{font-weight:700;white-space:nowrap}
+.answers li .pts{color:var(--cheese);white-space:nowrap}
+li.t1{border-left-color:#5b5570} li.t2{border-left-color:#8a7fb0}
+li.t3{border-left-color:var(--water-dk)} li.t4{border-left-color:var(--water)}
+li.t5{border-left-color:var(--pink)} li.t6{border-left-color:var(--cheese);background:#2f2712}
+li.t6 .tier{color:var(--cheese)}
+li.miss{border-left-color:var(--danger);opacity:.75}
+
+/* ---------- results ---------- */
+.res-title{text-align:center;font-size:22px;color:var(--cheese)}
+.res-depth{
+  text-align:center;font-size:46px;font-weight:700;color:var(--water);
+  text-shadow:3px 3px 0 #000;margin:4px 0;
+}
+.res-verdict{text-align:center;color:var(--txt-dim);margin:0 0 12px}
+.res-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.res-actions .btn{flex:1;min-width:140px}
+.res-answers li .q{white-space:normal}
+
+/* ---------- hall / how ---------- */
+#hall-body h3,.day-card h3{font-size:14px;color:var(--cheese);margin:14px 0 4px}
+.day-card{background:var(--panel);border:2px solid var(--line);padding:10px;margin-bottom:8px}
+.winner{color:var(--cheese);font-weight:700}
+.rank{display:flex;justify-content:space-between;gap:8px;font-size:13px;padding:3px 0;border-bottom:1px dashed var(--line)}
+.rank:last-child{border-bottom:0}
+.rank .nm{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rank .d{color:var(--water);white-space:nowrap}
+.rank .tag{white-space:nowrap;text-align:right}
+.rank.winner .tag{color:var(--cheese)}
+
+/* --- the day's leader, crowned on the leaderboard --------------------
+   One row, highlighted: a title on its own line above the name, so it
+   still reads correctly when the username is long and gets ellipsised. */
+.rank.king{
+  flex-wrap:wrap;
+  background:linear-gradient(90deg,rgba(255,214,102,.18),rgba(255,214,102,.03));
+  border:1px solid rgba(255,214,102,.5);
+  border-radius:6px;
+  padding:6px 8px;
+  margin:3px 0;
+}
+.rank.king .crown{
+  flex-basis:100%;
+  font-size:10px;
+  font-weight:700;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--cheese);
+}
+.rank.king .nm{color:var(--cheese);font-weight:700}
+.rank.king .d{font-weight:700}
+@media (prefers-reduced-motion:no-preference){
+  .rank.king{animation:crownIn .45s ease-out both}
+  @keyframes crownIn{from{opacity:0;transform:translateY(-3px)}to{opacity:1;transform:none}}
+}
+.tier-table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+.tier-table td,.tier-table th{padding:5px 6px;border-bottom:1px solid var(--line);text-align:left}
+.tier-table th{color:var(--txt-dim);font-size:11px;text-transform:uppercase;letter-spacing:.08em}
+.zone-list{list-style:none;padding:0;margin:8px 0;font-size:13px}
+.zone-list li{padding:3px 0;border-bottom:1px dashed var(--line);display:flex;gap:10px}
+.zone-list .d{color:var(--water);min-width:64px}
+.note{background:var(--panel);border-left:3px solid var(--cheese);padding:8px 10px;font-size:12px;color:var(--txt-dim);margin:10px 0}
+
+/* ---------- shared board (hall) ---------- */
+.days-list{list-style:none;margin:6px 0 0;padding:0;font-size:13px}
+.days-list li{display:flex;justify-content:space-between;gap:8px;padding:3px 0;border-bottom:1px dashed var(--line)}
+.days-list li:last-child{border-bottom:0}
+.days-list .dt{color:var(--txt-dim);white-space:nowrap}
+.days-list .wn{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.days-list .wd{color:var(--water);white-space:nowrap}
+#hall-shared .note{margin:10px 0 2px}
+code{font-family:var(--mono);font-size:12px;background:var(--panel);border:1px solid var(--line);padding:1px 4px;color:var(--water)}
