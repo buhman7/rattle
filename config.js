@@ -13,7 +13,7 @@
  * Full setup: README.md -> "Scores & the shared leaderboard". The Worker code
  * lives in server/ and runs on Cloudflare's free tier.
  */
-window.RATTLE_API = '';
+window.RATTLE_API = 'https://rattle-api.buhmoment.workers.dev';
 
 /* SHARED KEY (optional, only if you set SHARED_KEY on the Worker).
  *
@@ -42,4 +42,4 @@ window.RATTLE_API = '';
  * out-of-range or impossible dates, so scores cannot be inflated - but a
  * determined reader can still post under any name.
  */
-window.RATTLE_KEY = '';
+window.RATTLE_KEY = 'boid123';
